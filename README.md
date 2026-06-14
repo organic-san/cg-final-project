@@ -4,6 +4,8 @@
 
 專案透過 C++ + OpenGL，在空間中建立一個發光板與一個平面的空間。可以透過 ImGUI 所提供的面板進行參數的調整，觀察不同地面與光源的狀態對反射造成的影響。
 
+![pic](https://github.com/organic-san/cg-final-project/blob/main/pic/ltc-shading.png)
+
 ## build 方法
 
 ```bash
